@@ -1,3 +1,12 @@
+# LEETCODE 202
+# HAPPY NUMBER
+# PROBLEM LINK - 'https://leetcode.com/problems/happy-number/description/'
+
+'''
+we have a number n, and we need to return either 'True' or 'False' by checking if the sum of squares of the digits in 
+number n is equal to 1. if its equal to 1 then return 'True' else return 'False'. 
+'''
+
 class Solution(object):
     def isHappy(self, n):
         """
