@@ -1,4 +1,4 @@
-# LEETCODE PROBLEM 1
+# LEETCODE PROBLEM 167
 # TWO SUM 2
 # PROBLEM LINK - 'https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/description/?envType=problem-list-v2&envId=array'
 
